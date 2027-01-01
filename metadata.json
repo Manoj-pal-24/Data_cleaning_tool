@@ -1,0 +1,6 @@
+{
+  "name": "TableForge",
+  "description": "Multi-format automated data engineering and ML preprocessing engine. Extract, clean, audit, export in the original format (CSV, XLSX, JSON, PDF, DOCX), and generate a leak-free Python pipeline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
